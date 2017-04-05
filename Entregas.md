@@ -1,0 +1,8 @@
+# Entrevista 1
+[Entrevista 1](https://github.com/oliphantTalk/cadenaDeFavores/blob/master/ISII%20-%20Entrevista%201.docx)
+
+# Entrevista 2
+[Entrevista 2](https://github.com/oliphantTalk/cadenaDeFavores/blob/master/ISII%20-%20Entrevista%202.docx)
+
+# SRS
+[SRS 830](https://github.com/oliphantTalk/cadenaDeFavores/blob/master/ISII%20-%20Std%20(830)%20-%20SRS.doc)
