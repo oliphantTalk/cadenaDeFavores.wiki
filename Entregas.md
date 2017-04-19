@@ -6,3 +6,12 @@
 
 # SRS
 [SRS 830](https://github.com/oliphantTalk/cadenaDeFavores/blob/master/ISII%20-%20Std%20(830)%20-%20SRS.doc)
+
+# Entrevista 1 (revision)
+[Entrevista 1](https://github.com/oliphantTalk/cadenaDeFavores/blob/master/ISII-Entrevista1.docx.pdf)
+
+# Entrevista 2 (revision)
+[Entrevista 2](https://github.com/oliphantTalk/cadenaDeFavores/blob/master/ISII-Entrevista2.docx.pdf)
+
+# SRS (revision)
+[SRS 830](https://github.com/oliphantTalk/cadenaDeFavores/blob/master/ISII%20-%20Std%20(830)%20-%20SRS%20(revision).pdf)
