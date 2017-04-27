@@ -15,3 +15,6 @@
 
 # SRS (revision)
 [SRS 830](https://github.com/oliphantTalk/cadenaDeFavores/blob/master/ISII%20-%20Std%20(830)%20-%20SRS%20(revision).pdf)
+
+# Diagrama Entidad Relacion (Una Gauchada)
+[DER GAUCHADA]()
