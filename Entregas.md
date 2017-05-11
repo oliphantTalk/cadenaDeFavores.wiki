@@ -18,3 +18,9 @@
 
 # Diagrama Entidad Relacion (Una Gauchada)
 [DER GAUCHADA](https://github.com/oliphantTalk/cadenaDeFavores/blob/master/DER_GAUCHA.png)
+
+# PGP (3er Entrega)
+[PGP](https://github.com/oliphantTalk/cadenaDeFavores/blob/master/docs/IS2_PGP.pdf)
+
+# Riesgos (3er Entrega)
+[Riesgos](https://github.com/oliphantTalk/cadenaDeFavores/blob/master/docs/IS2_Riesgos.pdf)
