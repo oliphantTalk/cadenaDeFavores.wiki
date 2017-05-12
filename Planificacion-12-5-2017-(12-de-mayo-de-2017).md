@@ -1,4 +1,4 @@
-**### Planificacion del dia de hoy (12 de mayo de 2017) **
+### **Planificacion del dia de hoy (12 de mayo de 2017)**
 
 En el día de hoy, la reunión consistió en puntuar sobre la dificultad de realizar las historias de usuario.
 El medallero es el siguiente
