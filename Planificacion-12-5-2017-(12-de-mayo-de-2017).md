@@ -12,3 +12,14 @@ Historias de Usuario    Calificacion Final    Nahuel        Lola       Pilar    
 * Comprar Credito             5                 5            8           5           Consultas varias + actualizacion de valores como el credito del usuario y demas. 
 * Publicar Favor              5                 5            5           5           Varias Reglas de Negocio a tener en cuenta
 * Listar gauchadas            3                 5            3           3           Se despliega lista. Consulta un poco mas elaborada en DB
+
+
+<table>
+<tr>
+  <td><strong>Historia de usuario</strong></td>
+  <td><strong>Calificacion Final</strong></td>
+  <td><strong>Nahuel</strong></td>
+  <td><strong>Lola</strong></td>
+  <td><strong>Pilar</strong></td>
+</tr>
+</table>
