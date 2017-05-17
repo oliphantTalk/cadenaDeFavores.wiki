@@ -24,3 +24,6 @@
 
 # Riesgos (3er Entrega)
 [Riesgos](https://github.com/oliphantTalk/cadenaDeFavores/blob/master/docs/IS2_Riesgos.pdf)
+
+# DER (revision)
+[DER unaGauchada](https://github.com/oliphantTalk/cadenaDeFavores/blob/master/docs/20170517_183037.jpg)
