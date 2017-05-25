@@ -30,3 +30,6 @@
 
 # Riesgos (3er Entrega_ Revision)
 [Riesgos](https://github.com/oliphantTalk/cadenaDeFavores/blob/master/IS2_Riesgos_v1.1.pdf)
+
+# PGP (3er Entrega_ Revision)
+[PGP](https://github.com/oliphantTalk/cadenaDeFavores/blob/master/docs/IS2_PGP(2).pdf)
