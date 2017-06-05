@@ -34,5 +34,5 @@
 # PGP (3er Entrega_ Revision)
 [PGP](https://github.com/oliphantTalk/cadenaDeFavores/blob/master/docs/IS2_PGP(2).pdf)
 
-#PGP (3er Entrega_Revision2)
+# PGP (3er Entrega_Revision2)
 [PGP] (https://github.com/oliphantTalk/cadenaDeFavores/blob/master/docs/IS2_PGP_v1.2.pdf)
